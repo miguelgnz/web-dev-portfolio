@@ -83,7 +83,7 @@ const skill = (label, value) =>
 
 const doc = new Document({
   creator: "Miguel González",
-  title: "Miguel González — Frontend Engineer — CV",
+  title: "Miguel González — Senior Frontend Engineer — CV",
   styles: { default: { document: { run: { font: FONT, size: 20 } } } },
   numbering: {
     config: [
@@ -123,7 +123,7 @@ const doc = new Document({
           spacing: { after: 80 },
           children: [
             run(
-              "Frontend Engineer · React · Next.js · TypeScript · AI-assisted development",
+              "Senior Frontend Engineer · React · Next.js · TypeScript · AI-assisted development",
               { bold: true, color: ACCENT, size: 22 },
             ),
           ],
@@ -155,7 +155,7 @@ const doc = new Document({
 
         sectionTitle("Summary"),
         plain([
-          run("Frontend Engineer with "),
+          run("Senior Frontend Engineer with "),
           run("5+ years", { bold: true, color: INK }),
           run(
             " building production web apps in financial services, healthcare and cybersecurity — from Figma to API integration, tests and AWS delivery. Brings a ",
