@@ -36,11 +36,12 @@ export const siteData = {
   name: "Miguel González",
   firstName: "Miguel",
   lastName: "González",
-  role: "Frontend Engineer",
-  roleLine: "Frontend Engineer · QA · AI-assisted development",
-  tagline: "Frontend engineer with a QA mindset and an AI-first workflow.",
+  role: "Senior Frontend Engineer",
+  roleLine: "Senior Frontend Engineer · QA · AI-assisted development",
+  tagline:
+    "Senior frontend engineer with a QA mindset and an AI-first workflow.",
   description:
-    "Miguel González — Frontend Engineer with 5+ years building production React and Next.js apps, a QA mindset and an AI-first workflow with Claude Code.",
+    "Miguel González — Senior Frontend Engineer with 5+ years building production React and Next.js apps, a QA mindset and an AI-first workflow with Claude Code.",
   availability: "Open to remote frontend roles",
   location: "Guatemala City · GMT-6",
   languages: "English · Spanish",
