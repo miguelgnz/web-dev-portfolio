@@ -7,7 +7,7 @@ export default function PhoneMock() {
 
   return (
     <figure className="flex flex-[1_1_300px] flex-col items-center gap-3">
-      <div className="w-[300px] max-w-full overflow-hidden rounded-[44px] border-[10px] border-[#1f1f23] bg-[#0e1621]">
+      <div className="w-[300px] max-w-full overflow-hidden rounded-[52px] border-[10px] border-[#1f1f23] bg-[#1f1f23]">
         <DemoVideo
           mp4={video.mp4}
           webm={video.webm}
