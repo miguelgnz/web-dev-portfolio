@@ -8,7 +8,7 @@
     "lint": "eslint .",
     "preview": "npx serve out",
     "resume": "bash resume/build.sh",
-    "resume:docx": "node resume/make-docx.js"
+    "resume:docx": "node resume/make-docx.mjs"
   },
   "dependencies": {
     "next": "16.4.6",

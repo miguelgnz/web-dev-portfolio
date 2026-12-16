@@ -1,8 +1,8 @@
 // Builds the Word version of the CV (same content as resume/cv.html).
 // Usage: npm run resume:docx [output.docx]
-const fs = require("fs");
-const path = require("path");
-const {
+import fs from "node:fs";
+import path from "node:path";
+import {
   AlignmentType,
   BorderStyle,
   Document,
@@ -12,7 +12,7 @@ const {
   Paragraph,
   TabStopType,
   TextRun,
-} = require("docx");
+} from "docx";
 
 const INK = "18181B";
 const BODY = "3F3F46";
@@ -275,7 +275,11 @@ const doc = new Document({
 
 const out =
   process.argv[2] ||
-  path.join(__dirname, "dist", "Miguel_Gonzalez_Frontend_Engineer_CV.docx");
+  path.join(
+    import.meta.dirname,
+    "dist",
+    "Miguel_Gonzalez_Frontend_Engineer_CV.docx",
+  );
 
 Packer.toBuffer(doc).then((buffer) => {
   fs.mkdirSync(path.dirname(out), { recursive: true });
